@@ -1,0 +1,13 @@
+
+.increment-btn{
+    padding: 10px 20px;
+  background-color: var( --secondary-color);
+    margin: 10px;
+    color: white;
+    font-size: 30px;
+    border: none;
+}
+.increment-btn:hover{
+    cursor: pointer;
+    background-color: rgb(150, 0, 153);
+}

@@ -1,0 +1,17 @@
+/* here in index .css we will select one root selector */
+:root{
+  --primary-color: rgb(0, 255, 89);
+  --secondary-color:  cornflowerblue;
+  --font-family: 'Arial', sans-serif;
+}
+*{
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+}
+
+.flex-container{
+ display: flex;
+    justify-content: center;
+    align-items: center;
+}
